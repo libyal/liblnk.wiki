@@ -106,3 +106,48 @@ Unsupported extended characters are replaced to the Unicode replacement characte
 ## Also see
 * liblnk.h
 * man 3 liblnk
+
+# Python development
+
+## Get version
+```
+import pylnk
+
+pylnk.get_version()
+```
+
+## Open file
+```
+import pylnk
+
+lnk_file = pylnk.file()
+
+lnk_file.open("Calculator.lnk")
+
+lnk_file.close()
+```
+
+Note that the explicit call to close is not required.
+
+## Open file-like object
+```
+import pylnk
+
+file_object = open("Calculator.lnk", mode="rb")
+
+lnk_file = pylnk.file()
+
+lnk_file.open_file_object(file_object)
+
+lnk_file.close()
+```
+
+Note that the explicit call to close is not required.
+
+## Also see
+```
+import pylnk
+
+help(pylnk)
+help(pylnk.file)
+```
