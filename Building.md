@@ -420,8 +420,10 @@ sh msvscpp/scripts/vs2010_x64.sh
 
 To build liblnk using the Debian package tools make sure you have the following packages installed:
 ```
-sudo apt-get install build-essential debhelper fakeroot autotools-dev python-dev python-dev python-dev python-dev python-dev python-dev python-dev python-dev python-dev python-dev python-dev python-dev python-dev python-dev python-dev python-dev python-dev python-dev python-dev python-dev python-dev python-dev python-dev python-dev
+sudo apt-get install build-essential debhelper fakeroot autotools-dev python-dev
 ```
+
+If you downloaded the source using git make sure to run ./configure at least once to generate the dpkg packaging files.
 
 To build the Debian packages change into the source directory and run:
 ```
@@ -445,7 +447,7 @@ sudo dpkg -i liblnk_<version>-1_<arch>.deb
 # Using RedHat package tools (RPM)
 To build liblnk using the RedHat package tools make sure you have the following packages installed:
 ```
-yum install rpm-build python-devel python-devel python-devel python-devel python-devel python-devel python-devel python-devel python-devel python-devel python-devel python-devel python-devel python-devel python-devel python-devel python-devel python-devel python-devel python-devel python-devel python-devel python-devel python-devel python-devel
+yum install rpm-build python-devel
 ```
 
 To build:
