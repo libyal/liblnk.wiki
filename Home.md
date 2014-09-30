@@ -1,5 +1,8 @@
 liblnk is a library to access the Windows Shortcut File (LNK) format.
 
+Work in progress:
+* Shell item support
+
 Planned:
 * Multi-threading support
 * Python 3 support
